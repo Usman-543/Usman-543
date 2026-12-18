@@ -64,6 +64,7 @@ I build practical labs and projects around SIEM, WAF, endpoint monitoring, and s
 ### 📫 Connect
 
 - GitHub: [Usman-543](https://github.com/Usman-543)
+- LinkedIn: [muhammed-usman-8520a12bb](https://www.linkedin.com/in/muhammed-usman-8520a12bb/)
 
 ---
 
