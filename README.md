@@ -1,77 +1,38 @@
-<div align="center">
+# Muhammad Usman | Cybersecurity Graduate
 
-# Hi, I'm Usman 👋
+**SOC Analyst L1 candidate · Security Operations · Threat Detection · Incident Response**
 
-**Blue Team | SOC Analyst Aspirant | Cybersecurity Student**
+BS Cybersecurity, Mehran University of Engineering and Technology (MUET), 2026.
 
-Mehran University of Engineering & Technology (MUET) — Department of Cybersecurity
+I build defensive security labs to practice log analysis, alert triage, detection engineering and incident investigation. I am seeking entry-level SOC and cybersecurity analyst opportunities in Karachi, Pakistan.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Usman--543-181717?style=for-the-badge&logo=github)](https://github.com/Usman-543)
+## Featured projects
 
-</div>
+| Project | SOC skills demonstrated |
+|---|---|
+| [Microsoft Sentinel SIEM + SOAR Lab](https://github.com/Usman-543/Sentinel-SIEM-SOAR-Lab) | Windows/Azure log ingestion, KQL detections, incident triage, entity mapping and Logic App enrichment |
+| [Hypothesis-Driven Threat Hunting](https://github.com/Usman-543/hypothesis-driven-threat-hunting) | Windows process telemetry, Wazuh hunts, Sigma-style detection logic, MITRE ATT&CK and telemetry gaps |
+| [Odoo ERP Security Architecture](https://github.com/Usman-543/fyp-secure-odoo-erp) | Docker isolation, Nginx, ModSecurity WAF and Wazuh monitoring (final-year group project) |
+| [Wazuh SOC Home Lab](https://github.com/Usman-543/SOC-HomeLab-Wazuh) | Endpoint monitoring, Sysmon, FIM, vulnerability inventory and security configuration assessment |
 
----
+## Technical skills
 
-### 🛡️ About Me
+- SIEM and SOAR: Microsoft Sentinel, KQL, Azure Logic Apps, Wazuh, Splunk (lab practice).
+- Detection and investigation: Windows Security events, Sysmon, Sigma, MITRE ATT&CK, triage and threat hunting.
+- Infrastructure security: Linux, Windows, Docker, Nginx, ModSecurity, TLS, networking, FIM and vulnerability assessment.
+- Automation: Python, Bash, n8n, REST APIs and Git.
 
-I am a cybersecurity student focused on **Blue Team** operations, threat detection, and defensive security.
+## Education and achievements
 
-I build practical labs and projects around SIEM, WAF, endpoint monitoring, and secure application architectures to develop real-world SOC skills.
+- BS Cybersecurity, MUET (2026).
+- 3rd position, NADRA Bug Bounty Competition (2026).
+- Cisco Junior Cybersecurity Analyst Career Path; Threat Intelligence and Incident Response; Endpoint Security.
 
----
+## Currently building
 
-### 🔭 Featured Projects
+- Hypothesis-driven threat hunting and detection validation.
+- Additional SOC incident investigation case studies and Active Directory monitoring (planned).
 
-| Project | Description |
-|---------|-------------|
-| **[fyp-secure-odoo-erp](https://github.com/Usman-543/fyp-secure-odoo-erp)** | Hybrid security architecture for Odoo ERP — Nginx + ModSecurity WAF, TLS 1.3 & Wazuh SIEM (Final Year Project) |
-| **[hypothesis-driven-threat-hunting](https://github.com/Usman-543/hypothesis-driven-threat-hunting)** | Hypothesis-driven threat hunting lab using Wazuh + Sysmon + Sigma-style detections mapped to MITRE ATT&CK |
-| **[Sentinel-SIEM-SOAR-Lab](https://github.com/Usman-543/Sentinel-SIEM-SOAR-Lab)** | Microsoft Sentinel SIEM + SOAR lab with incident triage, custom analytics rules, and an automated response playbook |
-| **[SOC-HomeLab-Wazuh](https://github.com/Usman-543/SOC-HomeLab-Wazuh)** | Blue Team SOC Home Lab using Wazuh SIEM + Windows Agent + Sysmon + FIM + Vulnerability Detection |
-| **[Cryptography-Project](https://github.com/Usman-543/Cryptography-Project)** | Educational Cryptography project implemented in C++ |
+[LinkedIn](https://www.linkedin.com/in/muhammed-usman-8520a12bb/) | [GitHub](https://github.com/Usman-543)
 
----
-
-### 🛠️ Skills & Tools
-
-**SIEM / Detection**
-- Wazuh (Manager, Agent, Rules, Active Response)
-- Sysmon + File Integrity Monitoring (FIM)
-- Vulnerability Detection & SCA
-
-**Web Application Security**
-- ModSecurity + OWASP Core Rule Set
-- Nginx (Reverse Proxy + TLS 1.3)
-- Attack simulation (SQLi, XSS, Path Traversal, Brute Force)
-
-**Infrastructure**
-- Docker / Docker Compose
-- Ubuntu Server & Windows endpoints
-- VirtualBox Homelabs
-
-**Other**
-- C++ • Java • PHP • Git
-
----
-
-### 📈 Currently Learning / Building
-
-- Advanced Wazuh detection rules & Active Response
-- Threat hunting with MITRE ATT&CK mapping
-- SOAR concepts (TheHive / Shuffle)
-- Secure ERP / application hardening
-
----
-
-### 📫 Connect
-
-- GitHub: [Usman-543](https://github.com/Usman-543)
-- LinkedIn: [muhammed-usman-8520a12bb](https://www.linkedin.com/in/muhammed-usman-8520a12bb/)
-
----
-
-<div align="center">
-
-*Building practical Blue Team skills one lab at a time.*
-
-</div>
+*Portfolio evidence is from controlled labs and academic projects, not production SOC employment.*
