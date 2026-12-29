@@ -26,6 +26,7 @@ I build practical labs and projects around SIEM, WAF, endpoint monitoring, and s
 |---------|-------------|
 | **[fyp-secure-odoo-erp](https://github.com/Usman-543/fyp-secure-odoo-erp)** | Hybrid security architecture for Odoo ERP — Nginx + ModSecurity WAF, TLS 1.3 & Wazuh SIEM (Final Year Project) |
 | **[hypothesis-driven-threat-hunting](https://github.com/Usman-543/hypothesis-driven-threat-hunting)** | Hypothesis-driven threat hunting lab using Wazuh + Sysmon + Sigma-style detections mapped to MITRE ATT&CK |
+| **[Sentinel-SIEM-SOAR-Lab](https://github.com/Usman-543/Sentinel-SIEM-SOAR-Lab)** | Microsoft Sentinel SIEM + SOAR lab with incident triage, custom analytics rules, and an automated response playbook |
 | **[SOC-HomeLab-Wazuh](https://github.com/Usman-543/SOC-HomeLab-Wazuh)** | Blue Team SOC Home Lab using Wazuh SIEM + Windows Agent + Sysmon + FIM + Vulnerability Detection |
 | **[Cryptography-Project](https://github.com/Usman-543/Cryptography-Project)** | Educational Cryptography project implemented in C++ |
 
